@@ -1,4 +1,4 @@
-# ⚽ Sport-System: Montelibano Reservas Web
+# ⚽ Sport-System: Gestión Deportiva Inteligente 
 > **Sistema inteligente para la gestión de escenarios deportivos en Maicao, La Guajira.**
 
 ### 1. Nombre del Proyecto
