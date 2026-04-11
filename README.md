@@ -1,40 +1,42 @@
-# ⚽ Sport-System: Gestión Deportiva Inteligente
+# ⚽ Sport-System: Montelibano Reservas Web
+> **Sistema inteligente para la gestión de escenarios deportivos en Maicao, La Guajira.**
 
-### 1. Descripción del Proyecto
-**Sport-System** es una solución tecnológica integral diseñada para la digitalización y optimización operativa de escenarios deportivos. El sistema permite la gestión centralizada de reservas, el control de disponibilidad en tiempo real y la generación de métricas estratégicas para la toma de decisiones. 
+### 1. Nombre del Proyecto
+**Sport-System** — Plataforma integral de agendamiento y control operativo para la Cancha Sintética Montelibano.
 
-Desarrollado con un enfoque en alto rendimiento y experiencia de usuario (UX) deportiva, el software transforma la administración convencional en un ecosistema digital eficiente.
+---
 
 ### 2. Descripción del Problema
-En el contexto local de **Maicao**, la administración de complejos deportivos suele carecer de herramientas digitales, lo que deriva en:
-* **Ineficiencia Operativa:** Errores humanos en la asignación de turnos y solapamiento de horarios.
-* **Pérdida de Oportunidades:** Los usuarios no pueden consultar la disponibilidad de forma autónoma, lo que reduce la tasa de ocupación de las canchas.
-* **Opacidad de Datos:** Dificultad para rastrear ingresos, horas pico y el histórico de uso de las instalaciones.
-* **Gestión de Pagos Arcaica:** Falta de un canal directo y formalizado para la confirmación de apartados mediante anticipos.
+Históricamente, la **Cancha Montelibano** en Maicao ha gestionado su operación mediante métodos manuales (cuadernos y WhatsApp), lo que ha derivado en:
+* **Conflictos de Agenda:** Solapamiento de horarios y errores humanos en el registro de turnos.
+* **Opacidad de Datos:** Dificultad para visualizar la disponibilidad real, provocando pérdida de ingresos (lucro cesante).
+* **Barrera de Comunicación:** Los clientes dependen de una respuesta humana para confirmar un espacio de juego.
 
-**Sport-System** elimina estas barreras mediante una interfaz dinámica que conecta al administrador con el deportista de manera inmediata.
+**Sport-System** resuelve esto mediante una interfaz web de alta fidelidad que permite la visualización en tiempo real de la disponibilidad y la gestión administrativa automatizada.
 
 ---
 
 ### 3. Público Objetivo
-* **Administradores Deportivos:** Propietarios de complejos (como Cancha Montelibano) que necesitan una herramienta profesional para monitorear su negocio y maximizar la rentabilidad.
-* **Comunidad Deportiva:** Usuarios y equipos locales en busca de una plataforma ágil para reservar su espacio de juego desde cualquier dispositivo móvil.
+* **Comunidad Deportiva de Maicao:** Usuarios locales, equipos de fútbol recreativo y comunidades binacionales (colombianas, wayuu y venezolanas) que requieren un acceso ágil y visual a la cancha.
+* **Administradores de la Instalación:** Propietarios que buscan profesionalizar su negocio, optimizar la ocupación y obtener métricas precisas de ingresos y demanda.
 
 ---
 
 ### 4. Integrantes y Roles
-* **Breiner Rosellón** – **Lead Solution Architect:** Diseño de la arquitectura del sistema y lógica de negocio en JavaScript.
-* **Luis Miranda** – **Frontend Developer & UI Specialist:** Desarrollo de la interfaz de usuario, gestión de estilos avanzados (CSS3) y responsividad.
-* **Ramsés Sepúlveda** – **Backend Logic & Data Analyst:** Implementación de módulos de estadísticas, gestión de históricos y flujo de datos.
-* **Joás Alvarez** – **QA Engineer & Product Manager:** Validación de requerimientos, control de calidad en el flujo de reservas y documentación técnica.
+El equipo de desarrollo está conformado por cuatro ingenieros con responsabilidades clave para garantizar la integridad del sistema:
+
+* **Joas Álvarez** – *Frontend Lead*: Arquitectura del cliente, implementación de lógica en JavaScript y diseño de la tabla dinámica de disponibilidad.
+* **Ramses Sepúlveda** – *Project Manager*: Gestión del ciclo de vida del software, control de sprints en GitHub Projects y cumplimiento del cronograma.
+* **Luis Miranda** – *UX/UI Designer*: Diseño de la experiencia de usuario, sistema de diseño responsivo y arquitectura visual (Grid/Flexbox).
+* **Breiner Rosellón** – *QA Tester*: Aseguramiento de la calidad, validación de flujos de reserva, detección de bugs y documentación de casos de prueba.
 
 ---
 
-### Especificaciones Técnicas
-* **Arquitectura:** Single Page Application (SPA) basada en componentes nativos.
-* **Tecnologías:** HTML5 Semántico, CSS3 (Custom Properties & Grid Layout), JavaScript ES6+.
-* **Integraciones:** Módulo de enlace directo con WhatsApp Business para cierre de ventas.
-* **Métricas:** Panel de control con cálculo automático de tasa de ocupación e ingresos estimados.
+### 🛠️ Especificaciones Técnicas
+* **Frontend:** HTML5 Semántico y CSS3 Avanzado (CSS Grid para layouts globales y Flexbox para componentes).
+* **Interactividad:** JavaScript ES6+ nativo para manipulación dinámica del DOM.
+* **Sincronización:** Soporte para actualizaciones en tiempo real (WebSockets/Socket.io).
+* **Responsividad:** Interfaz optimizada para dispositivos móviles desde 320px.
 
 ---
-*Desarrollado en Maicao, La Guajira, como una propuesta innovadora para el sector deportivo local.*
+*Desarrollado en Maicao, La Guajira · 2026*
