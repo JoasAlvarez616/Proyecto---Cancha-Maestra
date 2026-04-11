@@ -1,4 +1,4 @@
-# 🏆 Sport-System: Gestión Deportiva Inteligente
+# ⚽ Sport-System: Gestión Deportiva Inteligente
 
 ### 1. Descripción del Proyecto
 **Sport-System** es una solución tecnológica integral diseñada para la digitalización y optimización operativa de escenarios deportivos. El sistema permite la gestión centralizada de reservas, el control de disponibilidad en tiempo real y la generación de métricas estratégicas para la toma de decisiones. 
@@ -30,7 +30,7 @@ En el contexto local de **Maicao**, la administración de complejos deportivos s
 
 ---
 
-### 🛠️ Especificaciones Técnicas
+### Especificaciones Técnicas
 * **Arquitectura:** Single Page Application (SPA) basada en componentes nativos.
 * **Tecnologías:** HTML5 Semántico, CSS3 (Custom Properties & Grid Layout), JavaScript ES6+.
 * **Integraciones:** Módulo de enlace directo con WhatsApp Business para cierre de ventas.
